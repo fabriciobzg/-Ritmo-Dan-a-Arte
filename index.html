@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ritmo Dança & Arte · Escola de dança em Itupeva/SP</title>
+<meta name="description" content="Escola de dança em Itupeva/SP. Ballet com metodologia cubana, jazz, dança contemporânea, circo e acrobacia, com turmas do bebê ao adulto. Agende uma aula experimental pelo WhatsApp.">
+<meta name="theme-color" content="#140e11">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ritmo Dança & Arte · Itupeva/SP">
+<meta property="og:description" content="Ballet, jazz, contemporâneo, circo e acrobacia. Turmas do bebê ao adulto.">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23140e11'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-style='italic' font-weight='700' font-size='44' fill='%23ee2075'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&display=swap">
+<link rel="preload" as="image" href="img/palco-vermelho.jpg" imagesrcset="img/palco-vermelho-900.jpg 900w, img/palco-vermelho.jpg 2000w" imagesizes="(min-width: 900px) 60vw, 100vw">
+<style>
+  :root {
+    --palco: #140e11;
+    --palco-2: #1f161a;
+    --creme: #f5eee4;
+    --creme-2: #ece2d5;
+    --tinta: #1c1317;
+    --tinta-suave: #5b4f54;
+    --magenta: #ee2075;          /* cor do logo */
+    --magenta-texto: #c2185b;    /* magenta legível sobre o creme */
+    --magenta-botao: #d6145f;    /* fundo de botão com texto branco legível */
+    --linha: rgba(28, 19, 23, 0.14);
+    --linha-clara: rgba(245, 238, 228, 0.16);
+
+    --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+    --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+    --serif: "Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
+    --sans: "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+    --borda: clamp(1.25rem, 4vw, 3.5rem);
+    --largura: 1240px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+  }
+  body {
+    margin: 0;
+    background: var(--creme);
+    color: var(--tinta);
+    font-family: var(--sans);
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    font-variation-settings: "wdth" 100;
+    text-rendering: optimizeLegibility;
+  }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--magenta); outline-offset: 3px; border-radius: 2px; }
+  [hidden] { display: none !important; }
+
+  .pular {
+    position: absolute; left: 1rem; top: -4rem; z-index: 50;
+    background: var(--creme); color: var(--tinta); padding: .6rem 1rem; border-radius: 6px;
+  }
+  .pular:focus { top: 1rem; }
+
+  .moldura { width: min(100% - 2 * var(--borda), var(--largura)); margin-inline: auto; }
+
+  /* Etiquetas em caixa alta, estreitas, como num programa de teatro */
+  .rotulo {
+    font-family: var(--sans);
+    font-stretch: 72%;
+    font-variation-settings: "wdth" 72;
+    font-weight: 600;
+    font-size: .8125rem;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--serif);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    margin: 0;
+    font-optical-sizing: auto;
+  }
+  h2 { font-size: clamp(2.25rem, 5.5vw, 4rem); line-height: 1; }
+  h2 em, h1 em { font-style: italic; }
+
+  /* ---------- Botões ---------- */
+  .botao {
+    --fundo: var(--magenta-botao);
+    display: inline-flex; align-items: center; justify-content: center; gap: .6rem;
+    min-height: 3.25rem; padding: .85rem 1.5rem;
+    border: 0; border-radius: 999px;
+    background: var(--fundo); color: #fff;
+    font: 600 1rem/1.1 var(--sans);
+    text-decoration: none; cursor: pointer;
+    touch-action: manipulation;
+    user-select: none; -webkit-user-select: none;
+    transition: transform 160ms var(--ease-out), background-color 150ms ease;
+  }
+  .botao:active { transform: scale(0.97); }
+  .botao svg { width: 1.25rem; height: 1.25rem; flex-shrink: 0; }
+  .botao--contorno {
+    background: transparent; color: inherit;
+    box-shadow: inset 0 0 0 1.5px currentColor;
+  }
+  .botao--claro { --fundo: var(--creme); color: var(--tinta); }
+  @media (hover: hover) and (pointer: fine) {
+    .botao:hover { --fundo: #bb1052; }
+    .botao--contorno:hover { background: rgba(245, 238, 228, .08); }
+    .botao--claro:hover { --fundo: #fff; }
+  }
+
+  /* ---------- Topo ---------- */
+  .topo {
+    background: var(--palco); color: var(--creme);
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+  .topo .moldura {
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    min-height: 4.5rem;
+  }
+  .marca { display: inline-flex; align-items: baseline; gap: .6rem; text-decoration: none; }
+  .marca__nome {
+    font-family: var(--serif); font-style: italic; font-weight: 700;
+    font-size: 1.85rem; line-height: 1; letter-spacing: -0.02em; color: var(--magenta);
+  }
+  .marca__sub { font-size: .75rem; color: rgba(245, 238, 228, .72); }
+  .menu { display: flex; align-items: center; gap: 1.75rem; }
+  .menu a:not(.botao) {
+    text-decoration: none; font-size: .95rem; color: rgba(245, 238, 228, .8);
+    transition: color 150ms ease;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .menu a:not(.botao):hover { color: var(--creme); }
+  }
+  .menu .botao { min-height: 2.75rem; padding: .6rem 1.15rem; font-size: .95rem; }
+  @media (max-width: 860px) {
+    .menu a:not(.botao) { display: none; }
+    .marca__sub { display: none; }
+  }
+
+  /* ---------- Abertura ---------- */
+  .abertura { background: var(--palco); color: var(--creme); overflow: hidden; }
+  .abertura__grade {
+    display: grid;
+    grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+    min-height: min(calc(100svh - 4.5rem), 820px);
+  }
+  .abertura__texto {
+    display: flex; flex-direction: column; justify-content: center;
+    padding: clamp(2.5rem, 6vw, 5rem) clamp(1.5rem, 4vw, 3.5rem) clamp(2.5rem, 6vw, 5rem) max(var(--borda), calc((100vw - var(--largura)) / 2));
+  }
+  .abertura__texto .rotulo { color: rgba(245, 238, 228, .7); }
+  .abertura h1 {
+    margin-top: 1.25rem;
+    font-size: clamp(3rem, 5.4vw, 5.5rem);
+    line-height: .95;
+    text-wrap: balance;
+    letter-spacing: -0.03em;
+  }
+  .abertura h1 em { color: var(--magenta); font-weight: 600; }
+  .abertura__lead {
+    margin: 1.5rem 0 0; max-width: 34ch;
+    color: rgba(245, 238, 228, .82); font-size: 1.125rem;
+  }
+  .abertura__acoes { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+  .nota {
+    display: inline-flex; align-items: center; gap: .55rem; margin-top: 2rem;
+    font-size: .95rem; color: rgba(245, 238, 228, .82); text-decoration: none;
+    font-variant-numeric: tabular-nums;
+  }
+  .nota strong { color: var(--creme); font-weight: 600; }
+  .nota__estrela { color: #f5b82e; letter-spacing: .05em; }
+  .nota span.sub { text-decoration: underline; text-decoration-color: rgba(245, 238, 228, .35); text-underline-offset: 3px; }
+  .abertura__foto { position: relative; margin: 0; min-height: 100%; }
+  .abertura__foto img {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    object-fit: cover; object-position: 38% 70%;
+  }
+  .abertura__foto figcaption {
+    position: absolute; right: 1rem; bottom: 1rem;
+    font-size: .75rem; color: rgba(245, 238, 228, .8);
+    background: rgba(20, 14, 17, .55); padding: .3rem .6rem; border-radius: 4px;
+  }
+
+  @media (max-width: 900px) {
+    .abertura__grade { grid-template-columns: 1fr; min-height: 0; }
+    .abertura__foto { order: -1; aspect-ratio: 16 / 10; min-height: 0; }
+    .abertura__foto figcaption { display: none; }
+    .abertura__texto { padding: 1.5rem var(--borda) 3rem; }
+    .abertura h1 { margin-top: .75rem; }
+    .abertura__lead { font-size: 1rem; margin-top: 1rem; }
+    .abertura__acoes { margin-top: 1.5rem; }
+  }
+
+  /* Entrada da abertura: uma vez por visita. Título lidera, o resto acompanha. */
+  @keyframes subir {
+    from { opacity: 0; transform: translateY(var(--de, 12px)); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes surgir { from { opacity: 0; } to { opacity: 1; } }
+  @media (prefers-reduced-motion: no-preference) {
+    .entra { animation: subir 560ms var(--ease-out) both; animation-delay: var(--atraso, 0ms); }
+    .entra--fade { animation: surgir 420ms var(--ease-out) both; animation-delay: var(--atraso, 0ms); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .entra, .entra--fade { animation: surgir 200ms ease both; }
+  }
+
+  /* ---------- Seções ---------- */
+  .secao { padding-block: clamp(4rem, 9vw, 7.5rem); }
+  .secao--escura { background: var(--palco); color: var(--creme); }
+  .cabeca { display: grid; gap: 1rem; margin-bottom: clamp(2rem, 5vw, 3.5rem); }
+  .cabeca .rotulo { color: var(--magenta-texto); }
+  .secao--escura .cabeca .rotulo { color: var(--magenta); }
+  .cabeca p { margin: 0; max-width: 56ch; color: var(--tinta-suave); }
+  .secao--escura .cabeca p { color: rgba(245, 238, 228, .75); }
+
+  /* ---------- Modalidades ---------- */
+  .filtros {
+    display: flex; flex-wrap: wrap; gap: .5rem; align-items: center;
+    margin-bottom: 1.25rem;
+  }
+  .chip {
+    min-height: 2.75rem; padding: .55rem 1.1rem;
+    border: 0; border-radius: 999px; cursor: pointer;
+    background: transparent; color: var(--tinta);
+    box-shadow: inset 0 0 0 1px var(--linha);
+    font: 500 .95rem/1 var(--sans);
+    touch-action: manipulation; user-select: none; -webkit-user-select: none;
+    transition: background-color 150ms ease, color 150ms ease, box-shadow 150ms ease, transform 160ms var(--ease-out);
+  }
+  .chip:active { transform: scale(0.97); }
+  .chip[aria-pressed="true"] { background: var(--tinta); color: var(--creme); box-shadow: none; }
+  @media (hover: hover) and (pointer: fine) {
+    .chip[aria-pressed="false"]:hover { box-shadow: inset 0 0 0 1px var(--tinta); }
+  }
+  .contagem {
+    margin: 0 0 .25rem; font-size: .9rem; color: var(--tinta-suave);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .modalidades { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--tinta); }
+  .modalidade {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 5fr) auto;
+    gap: .75rem 2.5rem; align-items: start;
+    padding: 1.75rem 0;
+    border-bottom: 1px solid var(--linha);
+  }
+  .modalidade h3 { font-size: clamp(1.75rem, 3.2vw, 2.5rem); line-height: 1.05; }
+  .modalidade__publico { display: block; margin-top: .5rem; color: var(--tinta-suave); }
+  .modalidade p { margin: 0 0 .9rem; max-width: 48ch; }
+  .turmas { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+  .turmas li {
+    padding: .3rem .7rem; border-radius: 999px;
+    background: var(--creme-2); font-size: .875rem;
+    transition: opacity 150ms ease;
+  }
+  .turmas li.apagada { opacity: .4; }
+  .modalidade .experimentar {
+    align-self: center;
+    display: inline-flex; align-items: center; gap: .45rem;
+    min-height: 2.75rem; padding: .5rem 0;
+    background: none; border: 0; cursor: pointer;
+    color: var(--magenta-texto); font: 600 .95rem/1 var(--sans);
+    touch-action: manipulation; user-select: none; -webkit-user-select: none;
+    transition: transform 160ms var(--ease-out);
+    white-space: nowrap;
+  }
+  .experimentar:active { transform: scale(0.97); }
+  .experimentar svg { width: 1.1rem; height: 1.1rem; transition: transform 150ms var(--ease-out); }
+  @media (hover: hover) and (pointer: fine) {
+    .experimentar:hover svg { transform: translateX(3px); }
+  }
+  @media (max-width: 760px) {
+    .modalidade { grid-template-columns: 1fr; padding: 1.5rem 0; }
+    .modalidade .experimentar { justify-self: start; }
+  }
+
+  /* ---------- Nos palcos ---------- */
+  .palcos__topo { display: flex; align-items: end; justify-content: space-between; gap: 1rem; }
+  .setas { display: none; gap: .5rem; }
+  @media (hover: hover) and (pointer: fine) { .setas { display: flex; } }
+  .seta {
+    width: 3rem; height: 3rem; border-radius: 50%; border: 0; cursor: pointer;
+    background: transparent; color: var(--creme); box-shadow: inset 0 0 0 1px var(--linha-clara);
+    display: grid; place-items: center;
+    transition: box-shadow 150ms ease, transform 160ms var(--ease-out);
+  }
+  .seta:hover { box-shadow: inset 0 0 0 1px var(--creme); }
+  .seta:active { transform: scale(0.95); }
+  .seta svg { width: 1.2rem; height: 1.2rem; }
+  .fita {
+    display: flex; gap: 1rem; overflow-x: auto;
+    scroll-snap-type: x proximity;
+    overscroll-behavior-x: contain;
+    padding: 0 var(--borda) .75rem;
+    scroll-padding-inline: var(--borda);
+    scrollbar-width: thin; scrollbar-color: rgba(245, 238, 228, .25) transparent;
+  }
+  .fita figure { margin: 0; flex: 0 0 auto; scroll-snap-align: start; }
+  .fita img {
+    height: clamp(240px, 42vw, 420px); width: auto; aspect-ratio: var(--ar);
+    object-fit: cover; border-radius: 4px; background: var(--palco-2);
+  }
+  .fita figcaption { margin-top: .6rem; font-size: .85rem; color: rgba(245, 238, 228, .65); }
+  @media (min-width: 1240px) {
+    .fita { padding-inline: calc((100vw - var(--largura)) / 2); scroll-padding-inline: calc((100vw - var(--largura)) / 2); }
+  }
+
+  /* ---------- Grade da semana ---------- */
+  .grade-vazia {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.5rem 3rem; align-items: center;
+    padding: clamp(1.5rem, 4vw, 2.5rem);
+    background: var(--creme-2); border-radius: 6px;
+  }
+  .grade-vazia p { margin: 0; max-width: 52ch; }
+  .grade-vazia strong { font-family: var(--serif); font-weight: 500; font-size: 1.5rem; line-height: 1.2; display: block; margin-bottom: .5rem; }
+  @media (max-width: 760px) { .grade-vazia { grid-template-columns: 1fr; } }
+
+  .dias-abas { display: none; gap: .4rem; overflow-x: auto; margin-bottom: 1rem; padding-bottom: .25rem; }
+  .grade { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); border-top: 1px solid var(--tinta); }
+  .grade-dia { border-right: 1px solid var(--linha); padding: 1rem .9rem 1.5rem; }
+  .grade-dia:last-child { border-right: 0; }
+  .grade-dia h3 { font-family: var(--sans); font-size: inherit; letter-spacing: .14em; margin-bottom: 1rem; }
+  .aulas { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
+  .aula {
+    display: grid; gap: .2rem; padding: .75rem .8rem;
+    background: #fff; border-radius: 4px; box-shadow: 0 1px 0 var(--linha);
+  }
+  .aula time { font-variant-numeric: tabular-nums; font-size: .85rem; color: var(--tinta-suave); }
+  .aula b { font-weight: 600; line-height: 1.25; }
+  .aula small { color: var(--tinta-suave); }
+  .aula button {
+    justify-self: start; margin-top: .25rem; padding: .25rem 0; min-height: 2rem;
+    background: none; border: 0; cursor: pointer; color: var(--magenta-texto);
+    font: 600 .85rem/1 var(--sans); touch-action: manipulation;
+  }
+  .sem-aula { color: var(--tinta-suave); font-size: .9rem; }
+  @media (max-width: 900px) {
+    .dias-abas { display: flex; }
+    .grade { grid-template-columns: 1fr; border-top: 0; }
+    .grade-dia { border: 0; padding: 0; }
+    .grade-dia:not(.ativo) { display: none; }
+    .grade-dia h3 { display: none; }
+  }
+
+  /* ---------- Aula experimental (ingresso) ---------- */
+  .experimental { background: var(--palco); color: var(--creme); }
+  .ingresso {
+    display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    background: var(--creme); color: var(--tinta);
+    border-radius: 10px;
+    position: relative;
+  }
+  .ingresso__form { padding: clamp(1.5rem, 4vw, 3rem); display: grid; gap: 1.4rem; align-content: start; }
+  .ingresso__canhoto {
+    position: relative;
+    padding: clamp(1.5rem, 4vw, 3rem);
+    border-left: 2px dashed rgba(28, 19, 23, .25);
+    display: grid; gap: 1rem; align-content: start;
+  }
+  /* recortes do picote */
+  .ingresso__canhoto::before, .ingresso__canhoto::after {
+    content: ""; position: absolute; left: -15px; width: 28px; height: 28px; border-radius: 50%;
+    background: var(--palco);
+  }
+  .ingresso__canhoto::before { top: -14px; }
+  .ingresso__canhoto::after { bottom: -14px; }
+  .campo { display: grid; gap: .45rem; }
+  .campo > span, fieldset legend { font-weight: 600; font-size: .95rem; }
+  .campos-lado { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1rem; }
+  input[type="text"], select {
+    width: 100%; min-height: 3.1rem; padding: .7rem .9rem;
+    font: 400 16px/1.3 var(--sans); color: var(--tinta);
+    background: #fff; border: 1px solid rgba(28, 19, 23, .22); border-radius: 6px;
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+  }
+  input[type="text"]:focus, select:focus { outline: none; border-color: var(--tinta); box-shadow: 0 0 0 3px rgba(238, 32, 117, .25); }
+  select {
+    appearance: none; -webkit-appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%231c1317' stroke-width='1.6'%3E%3Cpath d='M5 8l5 5 5-5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right .8rem center; background-size: 1.1rem;
+    padding-right: 2.5rem;
+  }
+  fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: .6rem; }
+  .segmentos { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .segmentos label { position: relative; }
+  .segmentos input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .segmentos span {
+    display: inline-flex; align-items: center; min-height: 2.75rem; padding: .5rem 1rem;
+    border-radius: 999px; box-shadow: inset 0 0 0 1px rgba(28, 19, 23, .22);
+    cursor: pointer; user-select: none; -webkit-user-select: none; touch-action: manipulation;
+    transition: background-color 150ms ease, color 150ms ease, transform 160ms var(--ease-out);
+  }
+  .segmentos span:active { transform: scale(0.97); }
+  .segmentos input:checked + span { background: var(--tinta); color: var(--creme); box-shadow: none; }
+  .segmentos input:focus-visible + span { outline: 2px solid var(--magenta); outline-offset: 2px; }
+
+  .bolha {
+    position: relative;
+    background: #fff; border-radius: 4px 14px 14px 14px;
+    padding: 1rem 1.1rem 1.6rem;
+    box-shadow: 0 1px 2px rgba(28, 19, 23, .12);
+    font-size: 1rem; line-height: 1.45;
+    white-space: pre-wrap; overflow-wrap: anywhere;
+    min-height: 9.5rem;
+  }
+  .bolha__para { color: var(--tinta-suave); font-size: .85rem; }
+  .bolha__para b { color: var(--tinta); font-variant-numeric: tabular-nums; }
+  .ingresso .botao { width: 100%; }
+  .ingresso__aviso { margin: 0; font-size: .85rem; color: var(--tinta-suave); }
+  .ingresso__titulo { font-family: var(--serif); font-size: 1.6rem; line-height: 1.1; }
+
+  @media (max-width: 860px) {
+    .ingresso { grid-template-columns: 1fr; }
+    .ingresso__canhoto { border-left: 0; border-top: 2px dashed rgba(28, 19, 23, .25); }
+    .ingresso__canhoto::before, .ingresso__canhoto::after { top: -15px; bottom: auto; }
+    .ingresso__canhoto::before { left: -14px; }
+    .ingresso__canhoto::after { left: auto; right: -14px; }
+  }
+  @media (max-width: 420px) { .campos-lado { grid-template-columns: 1fr; } }
+
+  /* ---------- A escola ---------- */
+  .escola { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(2rem, 6vw, 6rem); }
+  .escola__texto p { margin: 0 0 1.1rem; max-width: 52ch; }
+  .escola__texto .destaque {
+    font-family: var(--serif); font-weight: 500; font-size: clamp(1.35rem, 2.4vw, 1.75rem); line-height: 1.3; letter-spacing: -0.01em;
+  }
+  .linha-tempo { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--tinta); }
+  .linha-tempo li {
+    display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 1rem;
+    padding: 1.1rem 0; border-bottom: 1px solid var(--linha);
+  }
+  .linha-tempo time {
+    font-family: var(--serif); font-weight: 600; font-size: 1.6rem; line-height: 1; font-variant-numeric: lining-nums tabular-nums;
+    color: var(--magenta-texto);
+  }
+  .linha-tempo p { margin: 0; }
+  @media (max-width: 860px) { .escola { grid-template-columns: 1fr; } }
+
+  /* ---------- Corpo de baile ---------- */
+  .baile { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 6vw, 5rem); align-items: start; }
+  .baile figure { margin: 0; }
+  .baile figure img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; }
+  .baile figcaption { margin-top: .6rem; font-size: .85rem; color: rgba(245, 238, 228, .65); }
+  .baile__texto > p { margin: 0 0 1.75rem; max-width: 56ch; color: rgba(245, 238, 228, .82); }
+  .conquistas { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--linha-clara); }
+  .conquistas li {
+    display: grid; grid-template-columns: 4rem minmax(0, 1fr); gap: 1rem;
+    padding: 1rem 0; border-bottom: 1px solid var(--linha-clara);
+  }
+  .conquistas time { font-variant-numeric: tabular-nums; color: var(--magenta); font-weight: 600; }
+  .conquistas b { font-weight: 600; }
+  .conquistas span { color: rgba(245, 238, 228, .7); }
+  @media (max-width: 860px) { .baile { grid-template-columns: 1fr; } }
+
+  /* ---------- Contato ---------- */
+  .contato { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(2rem, 6vw, 5rem); }
+  .endereco { font-family: var(--serif); font-weight: 500; font-size: clamp(1.6rem, 3.4vw, 2.6rem); line-height: 1.15; letter-spacing: -0.015em; font-style: normal; margin: 0 0 1.75rem; }
+  .contato__acoes { display: flex; flex-wrap: wrap; gap: .75rem; }
+  .canais { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--tinta); }
+  .canais li { border-bottom: 1px solid var(--linha); }
+  .canais a {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 1rem;
+    padding: 1.1rem 0; text-decoration: none;
+  }
+  .canais .rotulo { color: var(--tinta-suave); display: block; margin-bottom: .2rem; }
+  .canais b { font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+  .canais svg { width: 1.2rem; height: 1.2rem; color: var(--magenta-texto); transition: transform 150ms var(--ease-out); }
+  @media (hover: hover) and (pointer: fine) {
+    .canais a:hover svg { transform: translateX(3px); }
+  }
+  .google {
+    margin-top: 2rem; display: flex; align-items: center; gap: 1rem;
+    padding: 1.1rem 1.25rem; background: var(--creme-2); border-radius: 6px; text-decoration: none;
+  }
+  .google__nota { font-family: var(--serif); font-weight: 600; font-size: 2.6rem; line-height: 1; font-variant-numeric: lining-nums; }
+  .google small { display: block; color: var(--tinta-suave); }
+  @media (max-width: 860px) { .contato { grid-template-columns: 1fr; } }
+
+  .rodape { background: var(--palco); color: rgba(245, 238, 228, .7); font-size: .9rem; padding-block: 2rem calc(2rem + env(safe-area-inset-bottom, 0px)); }
+  .rodape .moldura { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+  .rodape a { color: var(--creme); }
+
+  /* ---------- Barra fixa no celular ---------- */
+  .barra {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+    padding: .75rem var(--borda) calc(.75rem + env(safe-area-inset-bottom, 0px));
+    background: rgba(20, 14, 17, .94);
+    -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+    transform: translateY(100%);
+    visibility: hidden;
+    transition: transform 200ms var(--ease-out), visibility 0s linear 200ms;
+  }
+  .barra.visivel {
+    transform: none; visibility: visible;
+    transition: transform 300ms var(--ease-drawer), visibility 0s;
+  }
+  .barra .botao { width: 100%; }
+  @media (min-width: 761px) { .barra { display: none; } }
+  @media (max-width: 760px) { .rodape { padding-bottom: calc(6.5rem + env(safe-area-inset-bottom, 0px)); } }
+  @media (prefers-reduced-motion: reduce) {
+    .barra, .barra.visivel { transition-property: opacity, visibility; opacity: 0; transform: none; }
+    .barra.visivel { opacity: 1; }
+  }
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="moldura">
+    <a class="marca" href="#" aria-label="Ritmo Dança & Arte, início">
+      <span class="marca__nome">Ritmo</span>
+      <span class="marca__sub rotulo">Dança &amp; Arte</span>
+    </a>
+    <nav class="menu" aria-label="Principal">
+      <a href="#modalidades">Modalidades</a>
+      <a href="#grade">Horários</a>
+      <a href="#escola">A escola</a>
+      <a href="#contato">Contato</a>
+      <a class="botao" href="#experimental">Aula experimental</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="abertura" aria-labelledby="titulo">
+    <div class="abertura__grade">
+      <div class="abertura__texto">
+        <p class="rotulo entra--fade" style="margin:0">Escola de dança · Itupeva/SP</p>
+        <h1 id="titulo" class="entra" style="--de:16px">Venha <em>dançar</em> com a gente.</h1>
+        <p class="abertura__lead entra" style="--atraso:80ms;--de:10px">Ballet com metodologia cubana, jazz, contemporâneo, circo e acrobacia. Turmas do bebê ao adulto, numa escola de família que dança desde 1982.</p>
+        <div class="abertura__acoes entra" style="--atraso:140ms;--de:8px">
+          <a class="botao" href="#experimental">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.87 9.87 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.24 8.24 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.14.17-.29.19-.54.06a6.74 6.74 0 0 1-3.37-2.94c-.25-.44.25-.41.72-1.36.08-.17.04-.31-.02-.43-.06-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.66.31 2.78 2.78 0 0 0-.87 2.07c0 1.22.89 2.4 1.01 2.57.12.16 1.75 2.67 4.24 3.74 1.58.68 2.2.74 2.99.62.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
+            Agendar aula experimental
+          </a>
+          <a class="botao botao--contorno" href="#modalidades">Ver modalidades</a>
+        </div>
+        <a class="nota entra--fade" style="--atraso:200ms" href="https://www.google.com/maps/search/?api=1&amp;query=Ritmo%20Dan%C3%A7a%20%26%20Arte%20Itupeva" target="_blank" rel="noopener">
+          <span class="nota__estrela" aria-hidden="true">★★★★★</span>
+          <span><strong>4,9</strong> no Google · <span class="sub">16 avaliações</span></span>
+        </a>
+      </div>
+      <figure class="abertura__foto">
+        <img src="img/palco-vermelho.jpg"
+             srcset="img/palco-vermelho-900.jpg 900w, img/palco-vermelho.jpg 2000w"
+             sizes="(min-width: 900px) 60vw, 100vw"
+             width="2000" height="1333" fetchpriority="high"
+             alt="Três bailarinas da Ritmo em cena, sob luz vermelha no palco">
+        <figcaption>Alunas da Ritmo em cena</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="secao" id="modalidades" aria-labelledby="t-modalidades">
+    <div class="moldura">
+      <div class="cabeca">
+        <p class="rotulo">Modalidades e turmas</p>
+        <h2 id="t-modalidades">Do primeiro passo <em>ao palco.</em></h2>
+        <p>Filtre por idade e toque em <b>Experimentar</b> para montar a mensagem da aula experimental com a turma certa.</p>
+      </div>
+
+      <div class="filtros" role="group" aria-label="Filtrar por público">
+        <button class="chip" type="button" data-filtro="todas" aria-pressed="true">Todas</button>
+        <button class="chip" type="button" data-filtro="pequenos" aria-pressed="false">Bebês e pequenos</button>
+        <button class="chip" type="button" data-filtro="criancas" aria-pressed="false">Crianças</button>
+        <button class="chip" type="button" data-filtro="jovens" aria-pressed="false">Jovens e adultos</button>
+      </div>
+      <p class="contagem" id="contagem" aria-live="polite">9 modalidades</p>
+
+      <ul class="modalidades" id="lista-modalidades">
+        <li class="modalidade" data-id="ballet" data-publico="pequenos criancas jovens">
+          <div>
+            <h3>Ballet Clássico</h3>
+            <span class="modalidade__publico rotulo">Do pré-ballet ao intermediário</span>
+          </div>
+          <div>
+            <p>Técnica, postura e musicalidade com a metodologia cubana de ensino, que permite aos alunos prestar exames e receber certificados internacionais.</p>
+            <ul class="turmas">
+              <li data-publico="pequenos">Pré-Ballet</li>
+              <li data-publico="criancas">Ballet Preparatório</li>
+              <li data-publico="criancas jovens">Ballet Clássico Iniciante</li>
+              <li data-publico="criancas jovens">Ballet Clássico Pré-Intermediário</li>
+              <li data-publico="criancas jovens">Ballet Clássico Intermediário</li>
+            </ul>
+          </div>
+          <button class="experimentar" type="button">Experimentar <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button>
+        </li>
+
+        <li class="modalidade" data-id="jazz" data-publico="pequenos criancas jovens">
+          <div>
+            <h3>Jazz Dance</h3>
+            <span class="modalidade__publico rotulo">Baby, infantil, juvenil e adulto</span>
+          </div>
+          <div>
+            <p>Energia, giros e expressão. Foi com o jazz infantil que o Corpo de Baile da Ritmo levou alguns dos seus primeiros lugares em festivais.</p>
+            <ul class="turmas">
+              <li data-publico="pequenos">Baby Jazz</li>
+              <li data-publico="criancas">Jazz Infantil</li>
+              <li data-publico="jovens">Jazz Juvenil / Adulto</li>
+            </ul>
+          </div>
+          <button class="experimentar" type="button">Experimentar <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button>
+        </li>
+
+        <li class="modalidade" data-id="contemporanea" data-publico="jovens">
+          <div>
+            <h3>Dança Contemporânea</h3>
+            <span class="modalidade__publico rotulo">Juvenil e adulto</span>
+          </div>
+          <div>
+            <p>Peso, chão, respiração e improviso. Para quem quer se expressar com o corpo inteiro.</p>
+            <ul class="turmas">
+              <li data-publico="jovens">Dança Contemporânea</li>
+            </ul>
+          </div>
+          <button class="experimentar" type="button">Experimentar <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button>
+        </li>
+
+        <li class="modalidade" data-id="acrobatica" data-publico="pequenos criancas jovens">
+          <div>
+            <h3>Dança Acrobática</h3>
+            <span class="modalidade__publico rotulo">Baby, kids e FIT</span>
+          </div>
+          <div>
+            <p>Dança com elementos da ginástica: flexibilidade, força, estrelas e paradas de mão.</p>
+            <ul class="turmas">
+              <li data-publico="pequenos">Acro Baby</li>
+              <li data-publico="criancas">Acro Kids</li>
+              <li data-publico="jovens">Acro FIT</li>
+            </ul>
+          </div>
+          <button class="experimentar" type="button">Experimentar <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button>
+        </li>
+
+        <li class="modalidade" data-id="circo" data-publico="pequenos criancas jovens">
+          <div>
+            <h3>Circo</h3>
+            <span class="modalidade__publico rotulo">Baby, kids e adulto</span>
+          </div>
+          <div>
+            <p>Equilíbrio, coordenação e coragem com elementos das artes circenses.</p>
+            <ul class="turmas">
+              <li data-publico="pequenos">Circo Baby</li>
+              <li data-publico="criancas">Circo Kids</li>
+              <li data-publico="jovens">Circo Adulto</li>
+            </ul>
+          </div>
+          <button class="experimentar" type="button">Experimentar <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button>
+        </li>
+
+        <li class="modalidade" data-id="ballet-power" data-publico="jovens">
+          <div>
+            <h3>Ballet Power</h3>
+            <span class="modalidade__publico rotulo">Juvenil e adulto</span>
+          </div>
+          <div>
+            <p>Ballet para jovens e adultos, para quem quer começar agora ou voltar a dançar.</p>
+            <ul class="turmas">
+              <li data-publico="jovens">Ballet Power</li>
+            </ul>
+          </div>
+          <button class="experimentar" type="button">Experimentar <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button>
+        </li>
+
+        <li class="modalidade" data-id="criativa" data-publico="pequenos">
+          <div>
+            <h3>Dança Criativa</h3>
+            <span class="modalidade__publico rotulo">2 e 3 anos</span>
+          </div>
+          <div>
+            <p>O primeiro contato com a dança, com música, brincadeira e movimento para os pequenininhos.</p>
+            <ul class="turmas">
+              <li data-publico="pequenos">Dança Criativa</li>
+            </ul>
+          </div>
+          <button class="experimentar" type="button">Experimentar <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button>
+        </li>
+
+        <li class="modalidade" data-id="baby-fusion" data-publico="pequenos">
+          <div>
+            <h3>Baby Fusion</h3>
+            <span class="modalidade__publico rotulo">Mamãe e bebê</span>
+          </div>
+          <div>
+            <p>Uma aula para fazer junto com o bebê, com música, toque e movimento.</p>
+            <ul class="turmas">
+              <li data-publico="pequenos">Baby Fusion</li>
+            </ul>
+          </div>
+          <button class="experimentar" type="button">Experimentar <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button>
+        </li>
+
+        <li class="modalidade" data-id="video-dance" data-publico="jovens">
+          <div>
+            <h3>Video Dance</h3>
+            <span class="modalidade__publico rotulo">Juvenil e adulto</span>
+          </div>
+          <div>
+            <p>Coreografias pensadas para dançar e gravar, no clima dos videoclipes.</p>
+            <ul class="turmas">
+              <li data-publico="jovens">Video Dance</li>
+            </ul>
+          </div>
+          <button class="experimentar" type="button">Experimentar <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="secao secao--escura" aria-labelledby="t-palcos">
+    <div class="moldura palcos__topo cabeca">
+      <div style="display:grid;gap:1rem">
+        <p class="rotulo">Nos palcos</p>
+        <h2 id="t-palcos">A Ritmo <em>em cena.</em></h2>
+      </div>
+      <div class="setas">
+        <button class="seta" type="button" data-dir="-1" aria-label="Fotos anteriores"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M16 10H4M9 5l-5 5 5 5"/></svg></button>
+        <button class="seta" type="button" data-dir="1" aria-label="Próximas fotos"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button>
+      </div>
+    </div>
+    <div class="fita" id="fita" tabindex="0" aria-label="Fotos de apresentações da Ritmo">
+      <figure><img src="img/fadas.jpg" width="1200" height="800" style="--ar:3/2" loading="lazy" decoding="async" alt="Turma infantil fantasiada de fadas, com varinhas, em cena de cenário florido"><figcaption>Fadas</figcaption></figure>
+      <figure><img src="img/duo-acrobacia.jpg" width="1200" height="800" style="--ar:3/2" loading="lazy" decoding="async" alt="Duas alunas fazendo um movimento acrobático simétrico sob luz azul"><figcaption>Duo acrobático</figcaption></figure>
+      <figure><img src="img/jazz-rosa.jpg" width="1200" height="800" style="--ar:3/2" loading="lazy" decoding="async" alt="Grupo de alunas de figurino rosa em coreografia no palco"><figcaption>Figurino rosa</figcaption></figure>
+      <figure><img src="img/trio-contemporaneo.jpg" width="1024" height="683" style="--ar:1024/683" loading="lazy" decoding="async" alt="Três bailarinas de vestidos claros em coreografia contemporânea"><figcaption>Trio contemporâneo</figcaption></figure>
+      <figure><img src="img/baby-fundo-do-mar.jpg" width="1200" height="800" style="--ar:3/2" loading="lazy" decoding="async" alt="Pequenas bailarinas de tutu rosa num cenário de fundo do mar"><figcaption>Fundo do mar</figcaption></figure>
+      <figure><img src="img/grupo-infantil-bolo.jpg" width="1024" height="728" style="--ar:1024/728" loading="lazy" decoding="async" alt="Grupo infantil de tutus rosa posando ao redor de um bolo cenográfico"><figcaption>Grupo infantil</figcaption></figure>
+      <figure><img src="img/duo-contemporaneo.jpg" width="1024" height="727" style="--ar:1024/727" loading="lazy" decoding="async" alt="Duas bailarinas de mãos dadas em uma linha diagonal, em fundo escuro"><figcaption>Duo</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="secao" id="grade" aria-labelledby="t-grade">
+    <div class="moldura">
+      <div class="cabeca">
+        <p class="rotulo">Horários</p>
+        <h2 id="t-grade">Grade <em>da semana.</em></h2>
+      </div>
+
+      <div class="grade-vazia" id="grade-vazia">
+        <p><strong>Cada turma tem seus dias e horários.</strong>Conte para a gente quem vai dançar e qual modalidade interessa, e a recepção passa os horários da turma certa.</p>
+        <a class="botao" id="perguntar-horarios" href="https://wa.me/5511912785678" target="_blank" rel="noopener">Perguntar horários no WhatsApp</a>
+      </div>
+
+      <div id="grade-cheia" hidden>
+        <div class="dias-abas" role="tablist" aria-label="Dias da semana"></div>
+        <div class="grade" id="grade-dias"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao experimental" id="experimental" aria-labelledby="t-experimental">
+    <div class="moldura">
+      <div class="cabeca">
+        <p class="rotulo" style="color:var(--magenta)">Aula experimental</p>
+        <h2 id="t-experimental">Seu ingresso <em>para a primeira aula.</em></h2>
+        <p style="color:rgba(245,238,228,.75)">Preencha, confira a mensagem e envie pelo WhatsApp para combinar o dia com a recepção.</p>
+      </div>
+
+      <form class="ingresso" id="form-aula" novalidate>
+        <div class="ingresso__form">
+          <fieldset>
+            <legend>Quem vai dançar?</legend>
+            <div class="segmentos">
+              <label><input type="radio" name="quem" value="filha" checked><span>Minha filha</span></label>
+              <label><input type="radio" name="quem" value="filho"><span>Meu filho</span></label>
+              <label><input type="radio" name="quem" value="eu"><span>Eu</span></label>
+            </div>
+          </fieldset>
+
+          <div class="campos-lado">
+            <label class="campo">
+              <span id="rotulo-nome">Nome da aluna</span>
+              <input type="text" name="nome" autocomplete="off" autocapitalize="words" enterkeyhint="next" placeholder="Nome">
+            </label>
+            <label class="campo">
+              <span>Idade</span>
+              <input type="text" name="idade" autocomplete="off" inputmode="text" enterkeyhint="done" placeholder="ex.: 6 anos">
+            </label>
+          </div>
+
+          <label class="campo">
+            <span>Modalidade e turma</span>
+            <select name="turma" id="campo-turma">
+              <option value="">Ainda não sei, quero ajuda</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="ingresso__canhoto">
+          <p class="rotulo" style="margin:0;color:var(--magenta-texto)">Mensagem pronta</p>
+          <p class="bolha__para" style="margin:0">Para <b>(11) 91278-5678</b> · WhatsApp da Ritmo</p>
+          <div class="bolha" id="previa" aria-live="polite"></div>
+          <a class="botao" id="enviar" href="https://wa.me/5511912785678" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.87 9.87 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.24 8.24 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.14.17-.29.19-.54.06a6.74 6.74 0 0 1-3.37-2.94c-.25-.44.25-.41.72-1.36.08-.17.04-.31-.02-.43-.06-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.66.31 2.78 2.78 0 0 0-.87 2.07c0 1.22.89 2.4 1.01 2.57.12.16 1.75 2.67 4.24 3.74 1.58.68 2.2.74 2.99.62.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
+            Enviar pelo WhatsApp
+          </a>
+          <p class="ingresso__aviso">Abre o WhatsApp com o texto acima. Dá para editar antes de enviar.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="secao" id="escola" aria-labelledby="t-escola">
+    <div class="moldura">
+      <div class="cabeca">
+        <p class="rotulo">A escola</p>
+        <h2 id="t-escola">Uma história <em>de família.</em></h2>
+      </div>
+      <div class="escola">
+        <div class="escola__texto">
+          <p class="destaque">A Ritmo nasceu em 1982 com a bailarina e educadora física Cristina Pupo. Hoje é dirigida pelas filhas, Camila Pupo e Renata Pupo.</p>
+          <p>A proposta é ensinar dança com qualidade, com um corpo docente que se atualiza sempre e que é, acima de tudo, apaixonado pela profissão.</p>
+          <p>Desde 2013, a escola é credenciada junto à Escola do Ballet Nacional de Cuba. Com a metodologia cubana, os alunos podem prestar exames e receber certificados internacionais.</p>
+        </div>
+        <ol class="linha-tempo">
+          <li><time datetime="1982">1982</time><p>Cristina Pupo cria a Ritmo Academia de Dança em Jundiaí.</p></li>
+          <li><time datetime="1988">1988</time><p>Menção honrosa da Prefeitura de Jundiaí pela contribuição à cultura da cidade.</p></li>
+          <li><time datetime="1994">1994</time><p>A escola vem para Itupeva como Estúdio de Dança, a primeira escola especializada em dança da cidade.</p></li>
+          <li><time datetime="2010">2010</time><p>Camila e Renata Pupo reabrem a Ritmo em Itupeva.</p></li>
+          <li><time datetime="2013">2013</time><p>Credenciamento junto à Escola do Ballet Nacional de Cuba e chegada da metodologia cubana.</p></li>
+          <li><time datetime="2014">2014</time><p>Nasce o Corpo de Baile, que representa a escola em festivais pelo país.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao secao--escura" aria-labelledby="t-baile">
+    <div class="moldura">
+      <div class="cabeca">
+        <p class="rotulo">Corpo de Baile</p>
+        <h2 id="t-baile">Dos ensaios <em>aos festivais.</em></h2>
+      </div>
+      <div class="baile">
+        <figure>
+          <img src="img/corpo-de-baile.jpg" width="640" height="480" loading="lazy" decoding="async" alt="Alunas do Corpo de Baile da Ritmo reunidas na plateia de um teatro, com camisetas iguais">
+          <figcaption>Corpo de Baile da Ritmo</figcaption>
+        </figure>
+        <div class="baile__texto">
+          <p>Alunos selecionados representam a Ritmo em festivais dentro e fora de São Paulo. O objetivo vai além do palco: técnica, responsabilidade com o grupo, autonomia e aprender a lidar com vitórias e fracassos.</p>
+          <ul class="conquistas">
+            <li><time datetime="2019">2019</time><p style="margin:0"><b>Passe livre para a final do All Dance World</b><br><span>Orlando, Flórida, representando Itupeva e o Brasil</span></p></li>
+            <li><time datetime="2018">2018</time><p style="margin:0"><b>1º lugar no Passo de Arte Internacional</b><br><span>“Festa do Chá”, jazz infantil</span></p></li>
+            <li><time datetime="2018">2018</time><p style="margin:0"><b>Selecionada para o CIB, em Portugal</b><br><span>Concurso Internacional de Bailados, com “Festa do Chá”</span></p></li>
+            <li><time datetime="2018">2018</time><p style="margin:0"><b>Melhores coreógrafas do Divino Passo Kids</b><br><span>Camila e Renata Pupo</span></p></li>
+            <li><time datetime="2018">2018</time><p style="margin:0"><b>Palco Aberto do 36º Festival de Joinville</b><br><span>“Mundo da Lua”</span></p></li>
+            <li><time datetime="2015">2015</time><p style="margin:0"><b>Palco Aberto do 33º Festival de Joinville</b><br><span>“Brincando na Confeitaria”</span></p></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="contato" aria-labelledby="t-contato">
+    <div class="moldura">
+      <div class="cabeca">
+        <p class="rotulo">Contato</p>
+        <h2 id="t-contato">Visite <em>a Ritmo.</em></h2>
+      </div>
+      <div class="contato">
+        <div>
+          <address class="endereco">R. Profa. Deolinda Silveira de Camargo, 251<br>Jardim São Vicente · Itupeva/SP</address>
+          <div class="contato__acoes">
+            <a class="botao" href="https://www.google.com/maps/dir/?api=1&amp;destination=R.%20Profa.%20Deolinda%20Silveira%20de%20Camargo%2C%20251%2C%20Itupeva%20-%20SP%2C%2013295-000" target="_blank" rel="noopener">Como chegar</a>
+            <a class="botao botao--contorno" href="#experimental">Aula experimental</a>
+          </div>
+          <a class="google" href="https://www.google.com/maps/search/?api=1&amp;query=Ritmo%20Dan%C3%A7a%20%26%20Arte%20Itupeva" target="_blank" rel="noopener">
+            <span class="google__nota">4,9</span>
+            <span><span class="nota__estrela" aria-hidden="true">★★★★★</span><small>16 avaliações no Google · ver avaliações</small></span>
+          </a>
+        </div>
+        <ul class="canais">
+          <li><a href="https://wa.me/5511912785678" target="_blank" rel="noopener"><span><span class="rotulo">WhatsApp</span><b>(11) 91278-5678</b></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></li>
+          <li><a href="tel:+551125805616"><span><span class="rotulo">Recepção</span><b>(11) 2580-5616</b></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></li>
+          <li><a href="https://www.instagram.com/ritmodanca/" target="_blank" rel="noopener"><span><span class="rotulo">Instagram</span><b>@ritmodanca</b></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="moldura">
+    <span>Ritmo Dança &amp; Arte · Itupeva/SP</span>
+    <a href="https://www.instagram.com/ritmodanca/" target="_blank" rel="noopener">@ritmodanca</a>
+  </div>
+</footer>
+
+<div class="barra" id="barra" aria-hidden="true">
+  <a class="botao" href="#experimental" tabindex="-1">Agendar aula experimental</a>
+</div>
+
+<script>
+/* ============================================================
+   EDITE AQUI: GRADE DA SEMANA
+   Uma linha por aula. Enquanto a lista estiver vazia, o site
+   mostra o convite para perguntar os horários no WhatsApp.
+
+   dia:    'seg', 'ter', 'qua', 'qui', 'sex' ou 'sab'
+   inicio: '08:00'
+   fim:    '09:00'
+   turma:  escreva igual ao nome da turma na lista de modalidades
+           (ex.: 'Jazz Infantil'), para o botão "Agendar" já
+           escolher a turma no formulário.
+   obs:    opcional (ex.: 'Sala 2' ou 'Professora Camila')
+
+   Exemplo:
+   { dia: 'seg', inicio: '08:00', fim: '09:00', turma: 'Jazz Infantil' },
+   ============================================================ */
+const GRADE = [
+
+];
+
+const WHATSAPP = '5511912785678';
+
+(function () {
+  const reduzir = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const easeOut = 'cubic-bezier(0.23, 1, 0.32, 1)';
+  const linkWhats = (texto) => 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(texto);
+
+  /* ---------- Filtro de modalidades ---------- */
+  const linhas = Array.from(document.querySelectorAll('.modalidade'));
+  const chips = Array.from(document.querySelectorAll('.chip'));
+  const contagem = document.getElementById('contagem');
+  const nomesFiltro = { todas: '', pequenos: ' para bebês e pequenos', criancas: ' para crianças', jovens: ' para jovens e adultos' };
+  let filtroAtual = 'todas';
+
+  function aplicarFiltro(filtro) {
+    filtroAtual = filtro;
+    chips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.filtro === filtro)));
+    let visiveis = 0;
+    linhas.forEach((linha) => {
+      const mostra = filtro === 'todas' || linha.dataset.publico.split(' ').includes(filtro);
+      linha.querySelectorAll('.turmas li').forEach((t) => {
+        t.classList.toggle('apagada', filtro !== 'todas' && !t.dataset.publico.split(' ').includes(filtro));
+      });
+      if (mostra) {
+        visiveis++;
+        if (linha.hidden) {
+          linha.hidden = false;
+          // Entram todas juntas: uma única troca de estado, sem fila.
+          linha.animate(
+            reduzir.matches
+              ? [{ opacity: 0 }, { opacity: 1 }]
+              : [{ opacity: 0, transform: 'translateY(6px)' }, { opacity: 1, transform: 'none' }],
+            { duration: 220, easing: easeOut }
+          );
+        }
+      } else {
+        linha.hidden = true;
+      }
+    });
+    contagem.textContent = visiveis + (visiveis === 1 ? ' modalidade' : ' modalidades') + nomesFiltro[filtro];
+  }
+  chips.forEach((c) => c.addEventListener('click', () => aplicarFiltro(c.dataset.filtro)));
+
+  /* ---------- Formulário: opções vêm da lista de modalidades ---------- */
+  const form = document.getElementById('form-aula');
+  const select = document.getElementById('campo-turma');
+  linhas.forEach((linha) => {
+    const grupo = document.createElement('optgroup');
+    grupo.label = linha.querySelector('h3').textContent;
+    linha.querySelectorAll('.turmas li').forEach((t) => {
+      const op = document.createElement('option');
+      op.value = t.textContent.trim();
+      op.textContent = t.textContent.trim();
+      grupo.appendChild(op);
+    });
+    select.appendChild(grupo);
+  });
+
+  function escolherTurma(nome) {
+    let op = Array.from(select.options).find((o) => o.value.toLowerCase() === nome.toLowerCase());
+    if (!op) {
+      op = new Option(nome, nome);
+      select.appendChild(op);
+    }
+    select.value = op.value;
+    atualizar();
+  }
+
+  function idadeTexto(valor) {
+    const v = valor.trim();
+    if (/^\d{1,2}$/.test(v)) return v + (v === '1' ? ' ano' : ' anos');
+    return v;
+  }
+
+  const rotuloNome = document.getElementById('rotulo-nome');
+  const previa = document.getElementById('previa');
+  const enviar = document.getElementById('enviar');
+
+  function montarMensagem() {
+    const dados = new FormData(form);
+    const quem = dados.get('quem');
+    const nome = (dados.get('nome') || '').trim();
+    const idade = idadeTexto(dados.get('idade') || '');
+    const turma = dados.get('turma');
+
+    const aula = turma ? 'uma aula experimental de ' + turma : 'uma aula experimental';
+    let texto = 'Olá, Ritmo! ';
+    if (quem === 'eu') {
+      texto += nome ? 'Meu nome é ' + nome + (idade ? ', tenho ' + idade : '') + ' e gostaria de agendar ' + aula + '.'
+                    : 'Gostaria de agendar ' + aula + (idade ? '. Tenho ' + idade + '.' : '.');
+    } else {
+      const parente = quem === 'filha' ? 'minha filha' : 'meu filho';
+      texto += 'Gostaria de agendar ' + aula + ' para ' + parente + (nome ? ' ' + nome : '') + (idade ? ', de ' + idade : '') + '.';
+    }
+    texto += turma ? ' Quais dias e horários vocês têm?' : ' Ainda não sei qual modalidade escolher, vocês podem me ajudar?';
+    return texto;
+  }
+
+  function atualizar() {
+    const quem = new FormData(form).get('quem');
+    rotuloNome.textContent = quem === 'filha' ? 'Nome da aluna' : quem === 'filho' ? 'Nome do aluno' : 'Seu nome';
+    const texto = montarMensagem();
+    previa.textContent = texto;
+    enviar.href = linkWhats(texto);
+  }
+  form.addEventListener('input', atualizar);
+  form.addEventListener('change', atualizar);
+  form.addEventListener('submit', (e) => { e.preventDefault(); enviar.click(); });
+  atualizar();
+
+  /* "Experimentar" leva a turma escolhida até o formulário */
+  linhas.forEach((linha) => {
+    linha.querySelector('.experimentar').addEventListener('click', () => {
+      const turmas = Array.from(linha.querySelectorAll('.turmas li'));
+      const daVez = turmas.find((t) => filtroAtual === 'todas' || t.dataset.publico.split(' ').includes(filtroAtual)) || turmas[0];
+      escolherTurma(daVez.textContent.trim());
+      document.getElementById('experimental').scrollIntoView({ behavior: reduzir.matches ? 'auto' : 'smooth', block: 'start' });
+    });
+  });
+
+  /* ---------- Grade da semana ---------- */
+  const DIAS = [['seg', 'Segunda'], ['ter', 'Terça'], ['qua', 'Quarta'], ['qui', 'Quinta'], ['sex', 'Sexta'], ['sab', 'Sábado']];
+  document.getElementById('perguntar-horarios').href = linkWhats('Olá, Ritmo! Gostaria de saber os dias e horários das turmas.');
+
+  const aulasValidas = GRADE.filter((a) => a && a.dia && a.turma);
+  if (aulasValidas.length) {
+    document.getElementById('grade-vazia').hidden = true;
+    document.getElementById('grade-cheia').hidden = false;
+    const abas = document.querySelector('.dias-abas');
+    const grade = document.getElementById('grade-dias');
+    const hojeIdx = new Date().getDay(); // 0 = domingo
+    const hoje = DIAS[Math.min(Math.max(hojeIdx - 1, 0), 5)][0];
+    const temAula = (d) => aulasValidas.some((a) => a.dia === d);
+    let ativo = temAula(hoje) ? hoje : (DIAS.find(([d]) => temAula(d)) || DIAS[0])[0];
+
+    DIAS.forEach(([id, nome]) => {
+      const aba = document.createElement('button');
+      aba.type = 'button'; aba.className = 'chip'; aba.textContent = nome.slice(0, 3);
+      aba.setAttribute('role', 'tab'); aba.dataset.dia = id;
+      aba.setAttribute('aria-controls', 'dia-' + id);
+      abas.appendChild(aba);
+
+      const col = document.createElement('div');
+      col.className = 'grade-dia'; col.id = 'dia-' + id; col.dataset.dia = id;
+      col.setAttribute('role', 'tabpanel');
+      const titulo = document.createElement('h3');
+      titulo.className = 'rotulo'; titulo.textContent = nome;
+      col.appendChild(titulo);
+
+      const doDia = aulasValidas.filter((a) => a.dia === id).sort((a, b) => (a.inicio || '').localeCompare(b.inicio || ''));
+      if (!doDia.length) {
+        const p = document.createElement('p'); p.className = 'sem-aula'; p.textContent = 'Sem aulas neste dia.';
+        col.appendChild(p);
+      } else {
+        const ul = document.createElement('ul'); ul.className = 'aulas';
+        doDia.forEach((a) => {
+          const li = document.createElement('li'); li.className = 'aula';
+          if (a.inicio) {
+            const t = document.createElement('time');
+            t.textContent = a.inicio + (a.fim ? '–' + a.fim : '');
+            li.appendChild(t);
+          }
+          const b = document.createElement('b'); b.textContent = a.turma; li.appendChild(b);
+          if (a.obs) { const s = document.createElement('small'); s.textContent = a.obs; li.appendChild(s); }
+          const bt = document.createElement('button'); bt.type = 'button'; bt.textContent = 'Agendar experimental';
+          bt.addEventListener('click', () => {
+            escolherTurma(a.turma);
+            document.getElementById('experimental').scrollIntoView({ behavior: reduzir.matches ? 'auto' : 'smooth', block: 'start' });
+          });
+          li.appendChild(bt);
+          ul.appendChild(li);
+        });
+        col.appendChild(ul);
+      }
+      grade.appendChild(col);
+    });
+
+    function ativar(dia) {
+      ativo = dia;
+      abas.querySelectorAll('button').forEach((b) => {
+        const sel = b.dataset.dia === dia;
+        b.setAttribute('aria-selected', String(sel));
+        b.setAttribute('aria-pressed', String(sel));
+      });
+      grade.querySelectorAll('.grade-dia').forEach((c) => c.classList.toggle('ativo', c.dataset.dia === dia));
+    }
+    abas.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) ativar(b.dataset.dia); });
+    ativar(ativo);
+  }
+
+  /* ---------- Fotos: setas no computador ---------- */
+  const fita = document.getElementById('fita');
+  document.querySelectorAll('.seta').forEach((s) => {
+    s.addEventListener('click', () => {
+      fita.scrollBy({ left: Number(s.dataset.dir) * fita.clientWidth * 0.8, behavior: reduzir.matches ? 'auto' : 'smooth' });
+    });
+  });
+
+  /* ---------- Barra fixa no celular ---------- */
+  const barra = document.getElementById('barra');
+  const vistos = new Map();
+  const alvos = [document.querySelector('.abertura'), document.getElementById('experimental'), document.querySelector('.rodape')];
+  const io = new IntersectionObserver((entradas) => {
+    entradas.forEach((e) => vistos.set(e.target, e.isIntersecting));
+    const algumVisivel = alvos.some((a) => vistos.get(a));
+    barra.classList.toggle('visivel', !algumVisivel);
+  });
+  alvos.forEach((a) => io.observe(a));
+})();
+</script>
+</body>
+</html>
